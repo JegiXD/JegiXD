@@ -23,9 +23,3 @@ In this first-person game, you plant vines, harvest grapes and bottle your own w
 I built a feeder with a 3D-printed enclosure and an ESP8266 that drives the motor. A Flutter app lets you dispense food on demand or schedule meals over local Wi-Fi.
 
 `C++` `ESP8266` `Flutter` `Dart` &nbsp; [Code and build report ↗](https://github.com/JegiXD/Matura-Izdelek-Srednja-Sola)
-
-### <img src="assets/bus.svg" width="30" height="30" align="center" alt=""> &nbsp;GTFS bus tracker
-
-My command-line tool reads local GTFS timetables. Pick a stop to see the next two hours of scheduled arrivals by route, either as clock times or minutes until arrival.
-
-`Java 17` `Maven` &nbsp; [Source code ↗](https://github.com/JegiXD/gtfs-bus-tracker)
